@@ -1,8 +1,10 @@
 const fs = require('fs');
+const { DateTime } = require('luxon');
 const { DAILY_EVENTS_FILE } = require('./constants');
 
+// Format today's date in local UK timezone instead of UTC ISO string
 function getTodayDate() {
-  return new Date().toISOString().slice(0, 10);
+  return DateTime.now().setZone('Europe/London').toFormat('yyyy-MM-dd');
 }
 
 function writeJSONFile(filePath, data) {
