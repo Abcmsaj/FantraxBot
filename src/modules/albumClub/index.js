@@ -383,7 +383,6 @@ function ensureAlbumClubFiles() {
 
 function createAlbumClubScheduler(client) {
     ensureAlbumClubFiles();
-
     if (client.__albumClubSchedulerStarted) return;
     client.__albumClubSchedulerStarted = true;
 
@@ -393,6 +392,8 @@ function createAlbumClubScheduler(client) {
         } catch (err) {
             console.error('<AlbumClub> Selection job failed:', err);
         }
+    }, {
+        timezone: "Europe/London"
     });
 
     cron.schedule(FINALIZE_CRON, async () => {
@@ -401,6 +402,8 @@ function createAlbumClubScheduler(client) {
         } catch (err) {
             console.error('<AlbumClub> Finalize job failed:', err);
         }
+    }, {
+        timezone: "Europe/London"
     });
 
     console.log(`<AlbumClub> Scheduler started. Selection: ${SELECTION_CRON} Finalize: ${FINALIZE_CRON}`);

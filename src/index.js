@@ -118,7 +118,8 @@ client.on('interactionCreate', async (interaction) => {
 cron.schedule('0 0 * * *', () => {
     birthdayCheckerFunction.birthdayCheckerFunction(client);
     createLineupChecker(client);
-    createAlbumClubScheduler(client);
+}, {
+    timezone: "Europe/London"
 });
 
 // --------------------
