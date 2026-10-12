@@ -319,6 +319,24 @@
       "album": "Soviet Kitsch",
       "createdAt": "2026-10-03T20:32:28.086Z",
       "dueAt": "2026-10-10T20:32:28.082+00:00",
+      "finalised": true,
+      "finalisedAt": "2026-10-10T23:15:05.930Z",
+      "rating": 3.58,
+      "tag": "Recommended"
+    },
+    {
+      "id": "1559115311377031291",
+      "guildId": "440856114678988861",
+      "forumChannelId": "1512427755478847539",
+      "threadId": "1559115311377031291",
+      "pollMessageId": "1559115313512063007",
+      "starterMessageId": "1559115311377031291",
+      "pickedUserId": "435219560678031371",
+      "pickedUserTag": "_maiku_",
+      "artist": "The Proclaimers",
+      "album": "Sunshine On Leith",
+      "createdAt": "2026-10-12T08:07:37.791Z",
+      "dueAt": "2026-10-19T09:07:37.786+01:00",
       "finalised": false
     }
   ]

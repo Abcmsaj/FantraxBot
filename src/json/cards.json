@@ -39,19 +39,19 @@
     "provisional": 9,
     "confirmed": 1,
     "cardAllowance": 4,
-    "monthReset": 11
+    "monthReset": 10
   },
   "446284106800693248": {
     "username": "elrevert",
     "provisional": 7,
     "confirmed": 2,
     "cardAllowance": 4,
-    "monthReset": 7
+    "monthReset": 10
   },
   "293477911955243008": {
     "username": "freshimitsu",
     "provisional": 17,
-    "confirmed": 0,
+    "confirmed": 1,
     "cardAllowance": 4,
     "monthReset": 8
   },
