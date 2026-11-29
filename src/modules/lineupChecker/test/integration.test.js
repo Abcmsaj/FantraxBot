@@ -48,12 +48,12 @@ const mockICSFeed = `
 BEGIN:VCALENDAR
 VERSION:2.0
 BEGIN:VEVENT
-SUMMARY:⚽️ Test Match 1
+SUMMARY:⚽️ Arsenal v Tottenham
 DTSTART:${kickoffTime}
 DTEND:${endTime}
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽️ Test Match 2
+SUMMARY:⚽️ Man Utd v Wolves
 DTSTART:${kickoffTime}
 DTEND:${endTime}
 END:VEVENT

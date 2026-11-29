@@ -11,12 +11,12 @@ const mockICSFeed = `
 BEGIN:VCALENDAR
 VERSION:2.0
 BEGIN:VEVENT
-SUMMARY:⚽️ Match One
+SUMMARY:⚽️ Arsenal v Tottenham
 DTSTART:${generateICSTime(90)}
 DTEND:${generateICSTime(120)}
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽️ Match Two
+SUMMARY:⚽️ Man Utd v Wolves
 DTSTART:${generateICSTime(90)}
 DTEND:${generateICSTime(120)}
 END:VEVENT
