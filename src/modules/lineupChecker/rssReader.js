@@ -4,7 +4,17 @@ const { formatLineupMessage } = require('./formatter');
 
 const parser = new RSSParser();
 
-async function checkRSSAndSend(client) {
+function getMatchKey(content) {
+  const matchTag = content.match(/\|\s*(#\w+)/i);
+  if (matchTag) return matchTag[1].toUpperCase();
+
+  const teams = [...content.matchAll(/\b([A-Z]{2,3}):/g)].map((m) => m[1]);
+  if (teams.length >= 2) return teams.slice(0, 2).sort().join('-');
+
+  return null;
+}
+
+async function checkRSSAndSend(client, postedMatches = new Set()) {
   try {
     const feed = await parser.parseURL(RSS_URL);
     const channel = client.channels.cache.get(CHANNEL_ID);
@@ -20,8 +30,17 @@ async function checkRSSAndSend(client) {
       const pubDate = new Date(item.isoDate).getTime();
 
       if (content.trim().includes('LINE-UPS') && pubDate <= now && now - pubDate <= 65000) {
+        const matchKey = getMatchKey(content);
+
+        if (matchKey && postedMatches.has(matchKey)) {
+          console.log(`<Lineup Checker> [SKIP] Duplicate LINE-UPS post for ${matchKey}`);
+          continue;
+        }
+
         const message = formatLineupMessage(content);
         await channel.send(message);
+        if (matchKey) postedMatches.add(matchKey);
+
         console.log(`<Lineup Checker> [SEND] Sent LINE-UPS post published at ${item.pubDate}`);
         newPosts++;
       }
