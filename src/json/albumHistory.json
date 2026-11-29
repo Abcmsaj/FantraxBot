@@ -1,6 +1,83 @@
 {
   "entries": [
     {
+      "userId": "446367658099605504",
+      "userTag": "beaker2505",
+      "artist": "Nick Mulvey",
+      "album": "First Mind",
+      "date": "2026-11-29T00:15:06.285Z",
+      "rating": 3.5,
+      "tag": "Recommended",
+      "threadId": "1573679998341087233",
+      "pollMessageId": "1573680000119603233"
+    },
+    {
+      "userId": "459845343111020547",
+      "userTag": "mjh1857",
+      "artist": "Palace",
+      "album": "Acoustic Tracks From The Arch",
+      "date": "2026-11-22T00:15:06.175Z",
+      "rating": 3.8,
+      "tag": "Recommended",
+      "threadId": "1571148794433765498",
+      "pollMessageId": "1571148795713032293"
+    },
+    {
+      "userId": "446217265722163201",
+      "userTag": "realrorylewis",
+      "artist": "Red Rum Club",
+      "album": "Matador",
+      "date": "2026-11-15T00:15:05.625Z",
+      "rating": 3.3,
+      "tag": "Recommended",
+      "threadId": "1568617753785667704",
+      "pollMessageId": "1568617755383697449"
+    },
+    {
+      "userId": "445993888021348372",
+      "userTag": "ejfreeman",
+      "artist": "Dove Ellis",
+      "album": "Blizzard",
+      "date": "2026-11-08T00:15:05.833Z",
+      "rating": 3.1,
+      "tag": "Recommended",
+      "threadId": "1566174973083648154",
+      "pollMessageId": "1566174975143051317"
+    },
+    {
+      "userId": "446367658099605504",
+      "userTag": "beaker2505",
+      "artist": "Them Crooked Vultures",
+      "album": "Them Crooked Vultures",
+      "date": "2026-11-01T00:15:05.998Z",
+      "rating": 3.36,
+      "tag": "Recommended",
+      "threadId": "1563628508318670988",
+      "pollMessageId": "1563628510944301108"
+    },
+    {
+      "userId": "196045564129968128",
+      "userTag": ".xad.",
+      "artist": "The Feeling",
+      "album": "Twelve Stops and Home",
+      "date": "2026-10-24T23:15:05.680Z",
+      "rating": 2.33,
+      "tag": "Not for us",
+      "threadId": "1560979463347380335",
+      "pollMessageId": "1560979477922709647"
+    },
+    {
+      "userId": "435219560678031371",
+      "userTag": "_maiku_",
+      "artist": "The Proclaimers",
+      "album": "Sunshine On Leith",
+      "date": "2026-10-19T20:09:47.648Z",
+      "rating": 3,
+      "tag": "Not for us",
+      "threadId": "1559115311377031291",
+      "pollMessageId": "1559115313512063007"
+    },
+    {
       "userId": "446284106800693248",
       "userTag": "elrevert",
       "artist": "Regina Spektor",
